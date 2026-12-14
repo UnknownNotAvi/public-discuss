@@ -1,0 +1,11 @@
+{
+    "origins": [
+        "http://localhost:4321",
+        "https://country-sunsets-ten.vercel.app"
+    ],
+    "originsRegex": [
+        "http://localhost:[0-9]+",
+        "https://country-sunsets-[a-z0-9-]*\\.vercel\\.app"
+    ],
+    "defaultCommentOrder": "oldest"
+}
